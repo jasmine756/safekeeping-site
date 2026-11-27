@@ -31,8 +31,11 @@ export function quoteShipping(items) {
 
   const allMedia = items.every((i) => i.ship_class === "media");
   if (allMedia) {
+    // Heavy items (like a boxed set) can carry their own Media Mail price;
+    // the box ships at the highest item price, plus $1 for each other item.
+    const first = Math.max(...items.map((i) => Number.isInteger(i.ship_price_cents) ? i.ship_price_cents : RATES.mediaFirst));
     return {
-      cents: RATES.mediaFirst + RATES.mediaEach * (items.length - 1),
+      cents: first + RATES.mediaEach * (items.length - 1),
       label: "USPS Media Mail (2–8 business days)",
       method: "media",
     };

@@ -178,7 +178,7 @@
 <header class="top" id="hdr">
   <a class="brand" href="/"><b>Safekeeping</b><i>✳</i></a>
   <nav class="mono">
-    <a href="/#rundown">The Rundown</a>
+    <a href="/#weekly-list">Black Estate Sales</a>
     <a href="/#papertrail">Black Paper Trail</a>
     <a href="/shop/" aria-current="page" style="color: var(--orange)">Shop</a>
     <button class="bag-btn mono" id="openBag" type="button">Bag <span class="bag-count" id="bagCount">0</span></button>
@@ -218,7 +218,7 @@
 
 <section class="how">
   <div class="how-inner">
-    <div><h4 class="mono">The Book Fund</h4><p>A quarter of every item's price, not counting shipping, goes toward five HBCU students' 2027 book costs. We'll share who it reaches and how it's spent. Want to give more? Become a founding member of the Rundown and $100 goes straight to the fund.</p></div>
+    <div><h4 class="mono">The Book Fund</h4><p>A quarter of every item's price, not counting shipping, goes toward five HBCU students' 2027 book costs. We'll share who it reaches and how it's spent. Want to give more? Become a founding member of Safekeeping and $100 goes straight to the fund.</p></div>
     <div><h4 class="mono">One of one</h4><p>Every piece here is a single copy. Once it's in your bag and paid for, it's yours, and it disappears from the shelf.</p></div>
     <div><h4 class="mono">Shipping</h4><p>Books and CDs go USPS Media Mail: $4.99 for the first, $1 for each one after. Magazines and anything else go Ground Advantage, priced at checkout.</p></div>
     <div><h4 class="mono">Packed like it matters</h4><p>Magazines ship flat in rigid mailers. Books get wrapped. We pack the way we'd want ours packed.</p></div>
@@ -429,7 +429,7 @@ function renderBag(error = "") {
     <button class="btn btn-orange" type="button" id="checkout">Check out</button>
     <p class="hint">Secure checkout by Stripe. Your items are held for you for half an hour once you start.</p>
     <p class="hint"><b>${money(Math.floor(sub * 0.25))}</b> of this order goes to the Safekeeping Book Fund.</p>
-    <div class="give">Want to give more? Become a founding member of The Rundown ($180/yr). $100 of it goes straight to the Book Fund. <a href="https://safekeepingirl.substack.com/subscribe" target="_blank" rel="noopener">Become a founding member →</a></div>`;
+    <div class="give">Want to give more? Become a founding member of Safekeeping ($180/yr). $100 of it goes straight to the Book Fund. <a href="https://safekeepingirl.substack.com/subscribe" target="_blank" rel="noopener">Become a founding member →</a></div>`;
 }
 
 async function checkout(btn) {

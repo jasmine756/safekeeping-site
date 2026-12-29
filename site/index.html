@@ -50,13 +50,13 @@
 <div style="background: #14100D; color: #FAF0E0; font-family: 'Libre Caslon Text', Georgia, serif; overflow-x: hidden">
 
   <div style="overflow: hidden; white-space: nowrap; padding: 9px 0; background: #FC3703; color: #14100D; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase">
-    <span style="padding: 0 14px">The Rundown is out now</span>✳<span style="padding: 0 14px">New issue every Thursday</span>✳<span style="padding: 0 14px">Shop Black. Literally. 25% funds HBCU students&rsquo; books</span>✳<span style="padding: 0 14px">The Rundown is out now</span>✳<span style="padding: 0 14px">New issue every Thursday</span>✳<span style="padding: 0 14px">Shop Black. Literally. 25% funds HBCU students&rsquo; books</span>
+    <span style="padding: 0 14px">The Black Estate Sales list is out now</span>✳<span style="padding: 0 14px">New issue every Thursday</span>✳<span style="padding: 0 14px">Shop Black. Literally. 25% funds HBCU students&rsquo; books</span>✳<span style="padding: 0 14px">The Black Estate Sales list is out now</span>✳<span style="padding: 0 14px">New issue every Thursday</span>✳<span style="padding: 0 14px">Shop Black. Literally. 25% funds HBCU students&rsquo; books</span>
   </div>
 
   <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; padding: 16px clamp(18px, 5vw, 52px); background: #14100D; border-bottom: 2px solid #FC3703">
     <a href="#top" style="display: inline-flex; align-items: baseline; gap: 10px; color: #FAF0E0"><span style="font-family: Anton, Impact, sans-serif; font-size: clamp(22px, 5.4vw, 28px); letter-spacing: 0.06em; text-transform: uppercase; color: #FAF0E0">Safekeeping</span><span style="font-size: 13px; color: #FC3703">✳</span></a>
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase">
-      <a href="#rundown" style="color: #FAF0E0">The Rundown</a>
+      <a href="#weekly-list" style="color: #FAF0E0">Black Estate Sales</a>
       <a href="#papertrail" style="color: #FAF0E0">Black Paper Trail</a>
       <a href="#family" style="color: #FAF0E0">Keep It in the Family</a>
       <a href="#about" style="color: #FAF0E0">About</a>
@@ -193,7 +193,7 @@
 
   <section style="padding: clamp(38px, 6vw, 70px) clamp(18px, 5vw, 52px); background: #14100D">
     <div style="max-width: 1180px; margin: 0 auto; border: 2px solid #FC3703; padding: clamp(22px, 4vw, 38px)">
-      <p style="margin: 0 0 clamp(20px, 3vw, 28px); display: flex; align-items: center; gap: 10px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FC3703"><span style="width: 9px; height: 9px; background: #FC3703; animation: sk-led 2.6s steps(1, end) infinite"></span>The new Rundown is out</p>
+      <p style="margin: 0 0 clamp(20px, 3vw, 28px); display: flex; align-items: center; gap: 10px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FC3703"><span style="width: 9px; height: 9px; background: #FC3703; animation: sk-led 2.6s steps(1, end) infinite"></span>The new Black Estate Sales list is out</p>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: clamp(20px, 3vw, 34px); align-items: stretch">
         <div style="display: flex; flex-direction: column">
           <p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(42px, 7vw, 68px); line-height: 0.88; color: #FC3703">New</p>
@@ -229,14 +229,15 @@
     </div>
   </section>
 
-  <section id="rundown" style="padding: clamp(42px, 7vw, 84px) clamp(18px, 5vw, 52px); background: #14100D">
+  <span id="rundown"></span>
+  <section id="weekly-list" style="padding: clamp(42px, 7vw, 84px) clamp(18px, 5vw, 52px); background: #14100D">
     <div style="max-width: 1280px; margin: 0 auto">
       <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 30px; margin-bottom: clamp(26px, 4vw, 40px)">
         <div>
           <sc-if value="{{ ninetiesMarkers }}" hint-placeholder-val="{{ true }}">
-            <p style="margin: 0 0 12px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FC3703">Side B ✳ The Rundown</p>
+            <p style="margin: 0 0 12px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FC3703">Side B ✳ Black Estate Sales, the weekly list</p>
           </sc-if>
-          <h2 style="margin: 0; max-width: 20ch; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(38px, 8vw, 76px); line-height: 0.9; text-transform: uppercase; color: #FAF0E0; text-wrap: balance">We do the digging. You get the rundown.</h2>
+          <h2 style="margin: 0; max-width: 20ch; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(38px, 8vw, 76px); line-height: 0.9; text-transform: uppercase; color: #FAF0E0; text-wrap: balance">We do the digging. You get the list.</h2>
         </div>
         <p style="margin: 0; max-width: 40ch; font-size: 17px; line-height: 1.6; color: #C9BCA6; text-wrap: pretty">Every Thursday we scan estate sale and auction listings and curate the ones holding Black cultural material worth a closer look, with a note on exactly what caught our eye.</p>
       </div>
@@ -245,7 +246,7 @@
         <article style="background: #FAF0E0; color: #14100D; border: 2px solid #FAF0E0; display: flex; flex-direction: column">
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; background: #14100D; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase">
             <sc-if value="{{ ninetiesMarkers }}" hint-placeholder-val="{{ true }}"><span style="color: #FAF0E0">Track 01</span></sc-if>
-            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past Rundown</span>
+            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past list</span>
           </div>
           <div style="aspect-ratio: 16 / 10; overflow: hidden; background: #14100D; border-bottom: 2px solid #14100D">
             <img loading="lazy" decoding="async" src="assets/card-cleveland-posters.jpg" alt="A Miles Davis at Birdland poster and a Muhammad Ali over Sonny Liston poster leaning against a wall on a wood floor" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%" />
@@ -256,7 +257,7 @@
               <p style="margin: 7px 0 0; font-family: 'Courier Prime', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #3D342A">Living estate of Jae + Wadsworth Jarrell</p>
             </div>
             <div>
-              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the Rundown</p>
+              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the list</p>
               <ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 16px; line-height: 1.45">
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>Founding members of AfriCOBRA, the Chicago art movement</span></li>
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>Thousands of pieces of vintage menswear, from Jae&rsquo;s shop</span></li>
@@ -276,7 +277,7 @@
         <article style="background: #FAF0E0; color: #14100D; border: 2px solid #FAF0E0; display: flex; flex-direction: column">
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; background: #14100D; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase">
             <sc-if value="{{ ninetiesMarkers }}" hint-placeholder-val="{{ true }}"><span style="color: #FAF0E0">Track 02</span></sc-if>
-            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past Rundown</span>
+            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past list</span>
           </div>
           <div style="aspect-ratio: 16 / 10; overflow: hidden; background: #14100D; border-bottom: 2px solid #14100D">
             <img loading="lazy" decoding="async" src="assets/card-swann-zuber.jpg" alt="Barbara Zuber painting of a smiling Black toddler in a yellow dress seated in a blue high chair draped with a red and white quilt" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%" />
@@ -287,7 +288,7 @@
               <p style="margin: 7px 0 0; font-family: 'Courier Prime', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #3D342A">African American Art · 20th anniversary sale</p>
             </div>
             <div>
-              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the Rundown</p>
+              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the list</p>
               <ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 16px; line-height: 1.45">
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>Barbara Zuber, signed lower right</span></li>
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>A red and white quilt thrown over the high chair</span></li>
@@ -307,7 +308,7 @@
         <article style="background: #FAF0E0; color: #14100D; border: 2px solid #FAF0E0; display: flex; flex-direction: column">
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px; background: #14100D; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase">
             <sc-if value="{{ ninetiesMarkers }}" hint-placeholder-val="{{ true }}"><span style="color: #FAF0E0">Track 03</span></sc-if>
-            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past Rundown</span>
+            <span style="display: inline-flex; align-items: center; gap: 7px; color: #C9BCA6"><span style="width: 8px; height: 8px; border-radius: 50%; border: 2px solid #C9BCA6"></span>From a past list</span>
           </div>
           <div style="aspect-ratio: 16 / 10; overflow: hidden; background: #14100D; border-bottom: 2px solid #14100D">
             <img loading="lazy" decoding="async" src="assets/card-blackscholar.jpg" alt="Issues of The Black Scholar journal from 1969 to 1987 fanned out" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%" />
@@ -318,7 +319,7 @@
               <p style="margin: 7px 0 0; font-family: 'Courier Prime', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #3D342A">Online auction · est. $300–400</p>
             </div>
             <div>
-              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the Rundown</p>
+              <p style="margin: 0 0 11px; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #14100D">Why it made the list</p>
               <ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 16px; line-height: 1.45">
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>27 issues of <em>The Black Scholar</em>, 1969 to 1987</span></li>
                 <li style="display: grid; grid-template-columns: 15px 1fr; gap: 8px"><span style="color: #FC3703">✳</span><span>Founded after the 1968 San Francisco State strike for Black studies</span></li>
@@ -338,7 +339,7 @@
       </div>
 
 
-      <p style="margin: 20px 0 0; max-width: 62ch; font-family: 'Courier Prime', monospace; font-size: 12px; line-height: 1.6; letter-spacing: 0.05em; color: #C9BCA6">Three examples from past Rundowns. The full Rundown covers many more sales across the country and lands with paid subscribers every Thursday on <a href="{{ substackUrl }}" style="color: #FC3703">Substack</a>.</p>
+      <p style="margin: 20px 0 0; max-width: 62ch; font-family: 'Courier Prime', monospace; font-size: 12px; line-height: 1.6; letter-spacing: 0.05em; color: #C9BCA6">Three examples from past lists. The full list covers many more sales across the country and lands with paid subscribers every Thursday on <a href="{{ substackUrl }}" style="color: #FC3703">Substack</a>.</p>
 
       <div style="margin-top: clamp(28px, 4vw, 40px); border: 2px solid #FC3703; padding: clamp(22px, 4vw, 34px)">
         <p style="margin: 0 0 clamp(18px, 3vw, 26px); font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FAF0E0">✳ Paid subscription · new issue every Thursday</p>
@@ -359,7 +360,7 @@
         </div>
         <div style="display: grid; gap: 8px; margin-top: clamp(20px, 3vw, 26px); padding-top: clamp(16px, 2vw, 20px); border-top: 2px solid #3A2C24; max-width: 56ch">
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9BCA6; text-wrap: pretty">Free subscribers get the finds and the stories behind them.</p>
-          <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9BCA6; text-wrap: pretty">Paid subscribers get The Rundown, the full weekly curation, every Thursday.</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9BCA6; text-wrap: pretty">Paid subscribers get Black Estate Sales, our full weekly list, every Thursday. It covers Black estate sales, plus The Edits: regular estate sales picked with a particular eye.</p>
         </div>
       </div>
 
@@ -589,7 +590,7 @@
       <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
         <div>
           <h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(38px, 8vw, 78px); line-height: 0.9; text-transform: uppercase; color: #FAF0E0; text-wrap: balance">Don't miss the next one</h2>
-          <p style="margin: 16px 0 12px; max-width: 50ch; font-size: 17px; line-height: 1.6; color: #14100D; text-wrap: pretty">Get The Rundown every Thursday: the weekend's Black estate sales before they open. Tell us your city so we know where to look.</p>
+          <p style="margin: 16px 0 12px; max-width: 50ch; font-size: 17px; line-height: 1.6; color: #14100D; text-wrap: pretty">Black Estate Sales, our weekly list, comes out every Thursday, before the weekend. It covers Black estate sales, plus The Edits: regular estate sales picked with a particular eye. Tell us your city so we know where to look.</p>
           <p style="margin: 0 0 clamp(24px, 4vw, 34px); max-width: 50ch; font-size: 17px; line-height: 1.6; color: #14100D; text-wrap: pretty"><b>Subscribe and get The Sale Day Checklist:</b> what to bring, where to look and how to shop a family's home with care. Your welcome email has the link.</p>
 
           <div style="display: inline-flex; padding: 3px; margin-bottom: clamp(24px, 4vw, 32px); background: #FAF0E0; border: 2px solid #14100D">
@@ -693,7 +694,7 @@
               <div style="display: grid; gap: 18px; padding-top: 6px; border-top: 2px solid #14100D">
                 <label style="display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: #14100D; max-width: 64ch">
                   <input type="checkbox" name="consent" required="required" style="margin-top: 3px" />
-                  <span>Yes, email me The Rundown, Safekeeping updates and sale alerts. You'll confirm on Substack next. Unsubscribe any time. See our <a href="#privacy" style="color: #14100D; text-decoration: underline">privacy policy</a>.</span>
+                  <span>Yes, email me the Black Estate Sales list, Safekeeping updates and sale alerts. You'll confirm on Substack next. Unsubscribe any time. See our <a href="#privacy" style="color: #14100D; text-decoration: underline">privacy policy</a>.</span>
                 </label>
                 <sc-if value="{{ errorWaitlist }}"><p style="margin: 0; padding: 12px 14px; background: #14100D; color: #FAF0E0; font-family: 'Courier Prime', monospace; font-size: 13px; line-height: 1.5">That didn't go through. Please try again, or subscribe on <a href="{{ substackUrl }}" style="color: #FC3703">Substack</a>.</p></sc-if>
                 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
@@ -758,7 +759,7 @@
       <sc-if value="{{ submitted }}">
         <div style="display: grid; gap: 22px; max-width: 640px; padding: clamp(26px, 5vw, 44px); background: #14100D; color: #FAF0E0">
           <p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(38px, 8vw, 66px); line-height: 0.9; text-transform: uppercase; color: #FAF0E0">📟 You're on.</p>
-          <p style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-size: clamp(19px, 3vw, 24px); line-height: 1.45; color: #FAF0E0; text-wrap: pretty">"When The Rundown reaches your city, you'll hear about it."</p>
+          <p style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-size: clamp(19px, 3vw, 24px); line-height: 1.45; color: #FAF0E0; text-wrap: pretty">"When our list reaches your city, you'll hear about it."</p>
           <div style="display: grid; gap: 14px; padding-top: 6px; border-top: 2px solid #FC3703">
             <p style="margin: 0; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #FC3703">While you wait</p>
             <a href="{{ substackUrl }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; background: #FC3703; color: #14100D; font-family: Anton, Impact, sans-serif; font-size: 16px; letter-spacing: 0.09em; text-transform: uppercase; justify-self: start" style-hover="background: #FAF0E0; color: #14100D; text-decoration: none">Read Safekeeping on Substack</a>
@@ -803,7 +804,7 @@
         <p style="margin: 0 0 14px; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #14100D">✳ Community submission</p>
         <h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(36px, 7.4vw, 66px); line-height: 0.9; text-transform: uppercase; text-wrap: balance">See something we should know about? Put us on.</h2>
         <p style="margin: 18px 0 0; max-width: 44ch; font-size: 17px; line-height: 1.6; color: #3D342A; text-wrap: pretty">A listing, an auction lot, a single object. Send us the link and tell us what you spotted. We will take the closer look.</p>
-        <p style="margin: 22px 0 0; padding-top: 18px; border-top: 2px solid #14100D; max-width: 44ch; font-family: 'Courier Prime', monospace; font-size: 12px; line-height: 1.65; color: #3D342A">Submitting does not guarantee editorial coverage or inclusion in The Rundown.</p>
+        <p style="margin: 22px 0 0; padding-top: 18px; border-top: 2px solid #14100D; max-width: 44ch; font-family: 'Courier Prime', monospace; font-size: 12px; line-height: 1.65; color: #3D342A">Submitting does not guarantee editorial coverage or inclusion in the Black Estate Sales list.</p>
       </div>
       <form onSubmit="{{ onSubmitTip }}" style="display: grid; gap: 14px; padding: clamp(20px, 4vw, 28px); border: 2px solid #14100D; background: #FFFFFF">
         <sc-if value="{{ notTipped }}" hint-placeholder-val="{{ true }}">
@@ -955,7 +956,7 @@
         <p style="margin: 0; max-width: 28ch; font-family: 'Courier Prime', monospace; font-size: 11px; font-weight: 700; line-height: 1.7; letter-spacing: 0.08em; text-transform: uppercase; color: #C9BCA6">Black material culture, found</p>
       </div>
       <div style="display: grid; gap: 11px; align-content: start; font-family: 'Courier Prime', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase">
-        <a href="#rundown" style="color: #FAF0E0">The Rundown</a>
+        <a href="#weekly-list" style="color: #FAF0E0">Black Estate Sales</a>
         <a href="#papertrail" style="color: #FAF0E0">Black Paper Trail</a>
         <a href="#family" style="color: #FAF0E0">Keep It in the Family</a>
         <a href="/shop/" style="color: #FC3703">Shop</a>
